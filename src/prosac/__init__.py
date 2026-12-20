@@ -3,4 +3,4 @@
 from .random_consensus import Model, ransac, prosac
 
 __all__ = ["Model", "ransac", "prosac"]
-__version__ = '0.0.1'
+__version__ = "0.1.0"

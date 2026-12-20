@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "prosac"
-version = "0.0.1"
+dynamic = ["version"]
 authors = [
     { name = "William Guimont-Martin", email = "william.guimont-martin@norlab.ulaval.ca" },
 ]
@@ -12,12 +12,19 @@ description = "PROSAC algorithm in python"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.8"
-dependencies = ["matplotlib", "numpy", "scipy"]
+dependencies = ["numpy", "scipy"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
+
+[project.optional-dependencies]
+examples = ["matplotlib"]
+dev = ["pytest", "matplotlib"]
+
+[tool.hatch.version]
+path = "src/prosac/__init__.py"
 
 [project.urls]
 Homepage = "https://github.com/willGuimont/prosac"
